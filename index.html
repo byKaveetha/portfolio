@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lakshani Wijendra — Business Analytics &amp; BI</title>
+<style>
+  :root{--navy:#101C30;--steel:#456B91;--grey:#E9EDF2;--white:#FFFFFF;--muted:#5b6b80}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,Roboto,sans-serif;background:var(--white);color:var(--navy);line-height:1.65}
+  a{color:inherit}
+  nav{position:sticky;top:0;z-index:10;background:var(--navy);color:var(--white);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+  nav .logo{font-weight:800;letter-spacing:.08em}
+  nav .logo span{color:#8fb3d9}
+  nav a{color:#c9d6e5;text-decoration:none;margin-left:1.4rem;font-size:.95rem}
+  nav a:hover{color:var(--white)}
+  .wrap{max-width:1000px;margin:auto;padding:5rem 2rem}
+  .alt{background:var(--grey)}
+  header.hero{background:var(--navy);color:var(--white)}
+  header.hero .wrap{padding:7rem 2rem 6rem}
+  .hero-grid{display:grid;grid-template-columns:1fr 300px;gap:3rem;align-items:center}
+  .photo{width:300px;height:300px;object-fit:cover;object-position:center 30%;border-radius:50%;border:6px solid var(--steel);box-shadow:0 0 0 10px rgba(69,107,145,.25)}
+  @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.photo{order:-1;width:200px;height:200px}}
+  .eyebrow{letter-spacing:.3em;font-size:.8rem;color:#8fb3d9;font-weight:600}
+  .hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;line-height:1.05;margin:.8rem 0}
+  .hero h1 span{color:#8fb3d9}
+  .hero h2{font-size:clamp(1.3rem,3vw,1.9rem);font-weight:400;margin-bottom:.8rem}
+  .hero p{color:#b8c6d8;max-width:640px}
+  .btns{margin-top:2.2rem}
+  .btn{display:inline-block;padding:.8rem 1.6rem;border-radius:4px;text-decoration:none;font-weight:600;margin:0 .8rem .8rem 0;border:1px solid var(--steel)}
+  .btn.primary{background:var(--steel);color:var(--white)}
+  .btn.primary:hover{background:#5a83ad}
+  .btn.ghost{color:var(--white)}
+  .btn.ghost:hover{background:rgba(255,255,255,.08)}
+  .section-title{font-size:2rem;font-weight:800;margin-bottom:.4rem}
+  .section-title+.rule{width:56px;height:4px;background:var(--steel);margin-bottom:2rem;border-radius:2px}
+  .lead{font-size:1.08rem;color:var(--muted);max-width:780px;margin-bottom:1rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+  .card{background:var(--white);border:1px solid #d6dee8;border-top:4px solid var(--steel);padding:1.6rem;border-radius:6px;transition:transform .2s,box-shadow .2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(16,28,48,.08)}
+  .card h3{font-size:1.1rem;margin-bottom:.5rem}
+  .card p{color:var(--muted);font-size:.95rem}
+  .num{font-size:.8rem;font-weight:700;color:var(--steel);letter-spacing:.1em}
+  .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
+  .tags span{font-size:.78rem;background:var(--grey);color:var(--navy);padding:.2rem .65rem;border-radius:20px}
+  table{width:100%;border-collapse:collapse;background:var(--white);border-radius:6px;overflow:hidden}
+  td{padding:.85rem 1.1rem;border-bottom:1px solid #e1e7ee;vertical-align:top}
+  td:first-child{font-weight:600;width:34%}
+  td:last-child{color:var(--muted)}
+  .badge{font-size:.72rem;background:#fff4dc;color:#8a5a00;padding:.1rem .5rem;border-radius:10px;margin-left:.4rem;font-weight:600}
+  .timeline>div{border-left:3px solid var(--steel);padding:0 0 2rem 1.4rem;position:relative}
+  .timeline>div::before{content:"";position:absolute;left:-8px;top:.35rem;width:13px;height:13px;border-radius:50%;background:var(--white);border:3px solid var(--steel)}
+  .timeline h3{font-size:1.15rem}
+  .timeline small{color:var(--steel);font-weight:600}
+  .timeline ul{margin:.6rem 0 0 1.1rem;color:var(--muted)}
+  .timeline p{color:var(--muted)}
+  .pills{display:flex;flex-wrap:wrap;gap:.6rem}
+  .pills span{border:1px solid var(--steel);color:var(--navy);padding:.45rem 1rem;border-radius:30px;font-size:.92rem;background:var(--white)}
+  .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2.5rem}
+  .two h3{margin-bottom:1rem}
+  .quote{border-left:4px solid var(--steel);padding-left:1.2rem;font-size:1.1rem;color:var(--navy);margin-top:1.5rem}
+  .contact{background:var(--navy);color:var(--white);text-align:center}
+  .contact p{color:#b8c6d8;margin:1rem auto 2rem;max-width:560px}
+  footer{background:#0b1424;color:#7f90a6;text-align:center;padding:1.5rem;font-size:.85rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">LAKSHANI<span>.</span></div>
+  <div><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+    <div class="eyebrow">BUSINESS · DATA · TECHNOLOGY</div>
+    <h1>Lakshani Wijendra<span>.</span></h1>
+    <h2>Turning Data into Business Value.</h2>
+    <p>Business Analytics &amp; Business Intelligence Professional · MIS · ERP · Digital Transformation · Sri Lanka</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">View my work</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+    </div>
+    <img class="photo" src="profile.jpg" alt="Lakshani Wijendra">
+  </div>
+</header>
+
+<section id="about"><div class="wrap">
+  <div class="section-title">About Me</div><div class="rule"></div>
+  <p class="lead">I'm a Business Analytics professional with hands-on experience in Management Information Systems, Business Intelligence, enterprise reporting and data-driven decision-making.</p>
+  <p class="lead">With a background in business management and analytics, I combine business knowledge, analytical thinking and technology to turn complex data into practical insights. My work includes building interactive dashboards, designing management reports, monitoring ERP implementation, automating reporting processes and analysing financial and operational performance.</p>
+  <p class="lead">I'm continually exploring emerging technologies, including AI, machine learning and cloud databases, to help organisations work more efficiently and make smarter decisions.</p>
+  <p class="quote"><strong>Connecting Business, Data &amp; Technology.</strong></p>
+</div></section>
+
+<section id="expertise" class="alt"><div class="wrap">
+  <div class="section-title">Professional Expertise</div><div class="rule"></div>
+  <div class="grid">
+    <div class="card"><h3>Business Analytics</h3><p>Business performance analysis, statistical analysis, KPI development and data-driven decision-making.</p></div>
+    <div class="card"><h3>Business Intelligence</h3><p>Interactive dashboards, data visualisation, executive reports and performance monitoring.</p></div>
+    <div class="card"><h3>ERP &amp; Information Systems</h3><p>SAP B1 implementation monitoring, Finance–IT coordination and information management.</p></div>
+    <div class="card"><h3>Process Automation</h3><p>Reporting automation, spreadsheet solutions and business process improvement.</p></div>
+    <div class="card"><h3>Financial &amp; Operational Analytics</h3><p>Financial reporting, inventory reconciliation, warehouse performance and sales analysis.</p></div>
+    <div class="card"><h3>AI &amp; Emerging Technologies</h3><p>Currently exploring artificial intelligence, machine learning, cloud databases and digital transformation.</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="section-title">Experience</div><div class="rule"></div>
+  <div class="timeline">
+    <div>
+      <h3>MIS / ERP Data Analyst</h3>
+      <small>Pussalla Meat Producers (Pvt) Ltd · Management Information Systems</small>
+      <ul>
+        <li>Develop management information reports and interactive Power BI dashboards for management</li>
+        <li>Monitor SAP B1 ERP implementation progress across departments, bridging Finance and IT</li>
+        <li>Translate business needs into functional specifications for ERP solutions</li>
+        <li>Build automated Excel-based reporting solutions and KPI frameworks</li>
+        <li>Analyse financial, sales, inventory and warehouse data</li>
+        <li>Improve data collection, validation and reporting processes</li>
+        <li>Run internal Excel training and knowledge-sharing sessions</li>
+        <li>Develop professional reporting templates and visualisation standards</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Accounts Assistant</h3>
+      <small>Pussalla Meat Producers (Pvt) Ltd · from 2020</small>
+      <ul>
+        <li>Nearly four years using SAP to extract, validate and report financial data</li>
+        <li>Analysed operating expenses and payables to support business performance</li>
+        <li>Automated financial and reporting processes, reducing manual effort</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+  <div class="section-title">Featured Projects</div><div class="rule"></div>
+  <div class="grid">
+    <div class="card"><div class="num">01</div><h3>ERP Implementation Monitoring System</h3><p>Progress-tracking and dashboard solution that gives management visibility of departmental ERP implementation activities.</p><div class="tags"><span>ERP</span><span>MIS</span><span>Project Analytics</span><span>Power BI</span></div></div>
+    <div class="card"><div class="num">02</div><h3>Financial Performance Dashboard</h3><p>Visualisation and reporting that communicates key financial indicators and business performance.</p><div class="tags"><span>Finance</span><span>BI</span><span>Data Visualisation</span></div></div>
+    <div class="card"><div class="num">03</div><h3>Warehouse &amp; Operational KPI Analysis</h3><p>Analysis of loading durations, vehicle loading quantities, warehouse productivity and operational efficiency.</p><div class="tags"><span>Operations</span><span>Excel</span><span>KPI Monitoring</span></div></div>
+    <div class="card"><div class="num">04</div><h3>Automated Stock Reconciliation</h3><p>Spreadsheet solution reconciling inventory movements, item codes, quantities and stock adjustments.</p><div class="tags"><span>Inventory</span><span>Excel</span><span>Automation</span></div></div>
+    <div class="card"><div class="num">05</div><h3>Sales Commission Calculation Model</h3><p>Commission framework covering sales quantities, bulk sales, target achievement, average prices and cash sales.</p><div class="tags"><span>Sales Analytics</span><span>Financial Modelling</span><span>Excel</span></div></div>
+    <div class="card"><div class="num">06</div><h3>Statistical &amp; Predictive Analytics</h3><p>Simple and multiple linear regression, residual analysis, variable transformations and model selection.</p><div class="tags"><span>Statistics</span><span>Predictive Analytics</span><span>Regression</span></div></div>
+    <div class="card"><div class="num">07</div><h3>Advanced Excel Corporate Training</h3><p>Delivered a training session on modern Excel functions such as UNIQUE, IFS, FILTER and GROUPBY, with slides and practical exercises.</p><div class="tags"><span>Training</span><span>Excel</span><span>Knowledge Sharing</span></div></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="section-title">Technical Skills</div><div class="rule"></div>
+  <table>
+    <tr><td>Business Intelligence</td><td>Microsoft Power BI</td></tr>
+    <tr><td>Spreadsheet Analytics</td><td>Advanced Microsoft Excel, Google Sheets</td></tr>
+    <tr><td>Data Visualisation</td><td>Interactive dashboards, charts, KPI scorecards</td></tr>
+    <tr><td>Data Management &amp; Programming</td><td>SQL, relational databases, Python, C#, VB</td></tr>
+    <tr><td>Business Systems</td><td>SAP B1 ERP, MIS, management reporting, Sage, QuickBooks</td></tr>
+    <tr><td>Statistical Analytics</td><td>Regression analysis, forecasting, descriptive statistics</td></tr>
+    <tr><td>Predictive Analytics</td><td>Predictive modelling, model evaluation</td></tr>
+    <tr><td>Financial &amp; Operational Analytics</td><td>Financial performance, commission modelling, inventory, warehouse KPIs</td></tr>
+    <tr><td>Cloud Technologies <span class="badge">Learning</span></td><td>AWS, Supabase</td></tr>
+    <tr><td>Artificial Intelligence <span class="badge">Learning</span></td><td>AI, Machine Learning, Deep Learning</td></tr>
+    <tr><td>Productivity Tools</td><td>PowerPoint, Word, Canva</td></tr>
+  </table>
+
+  <div class="section-title" style="margin-top:4rem">Core Competencies</div><div class="rule"></div>
+  <div class="pills">
+    <span>Analytical Thinking</span><span>Business Problem-Solving</span><span>Data-Driven Decision-Making</span><span>Process Improvement</span><span>Attention to Detail</span><span>Critical Thinking</span><span>Professional Communication</span><span>Training &amp; Knowledge Sharing</span><span>Cross-Functional Collaboration</span><span>Continuous Learning</span>
+  </div>
+</div></section>
+
+<section id="education" class="alt"><div class="wrap">
+  <div class="section-title">Education</div><div class="rule"></div>
+  <div class="two">
+    <div class="timeline">
+      <div><h3>Bachelor of Management Honours in Business Analytics</h3><small>CA Sri Lanka | SAB Campus · Reading</small></div>
+      <div><h3>Diploma in Computer-Based Accounting</h3><small>University of Sri Jayewardenepura · 2022–2023</small><p>ERP systems, database management, Advanced Excel, Sage and QuickBooks.</p></div>
+      <div><h3>Business Level 01</h3><small>The Institute of Chartered Accountants of Sri Lanka · 2020</small></div>
+      <div><h3>AAT Level 01 (Accounting Assistant)</h3><small>Association of Accounting Technicians of Sri Lanka · 2017</small></div>
+    </div>
+    <div>
+      <h3>Relevant Academic Areas</h3>
+      <div class="pills">
+        <span>Business Analytics</span><span>Predictive Analytics</span><span>Data Science</span><span>Statistical Analysis</span><span>Data Visualisation</span><span>Database Management</span><span>Operations Analytics</span><span>Machine Learning Concepts</span><span>Financial Management</span><span>Marketing &amp; Customer Analytics</span><span>Market Intelligence</span><span>Business Strategy</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-title">Career Objective</div><div class="rule"></div>
+  <p class="lead">To grow into a multidisciplinary professional at the intersection of business, data and technology, contributing to organisational growth through advanced analytics, business intelligence, enterprise information systems, process automation and digital transformation.</p>
+  <p class="lead">My long-term goal is to lead technology-driven business initiatives that improve operational efficiency, enable intelligent decision-making and create sustainable business value.</p>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="eyebrow">LET'S CONNECT</div>
+  <div class="section-title" style="margin-top:.6rem">Get in Touch</div>
+  <p>Open to opportunities in Business Analytics, Business Intelligence and MIS. I'd be glad to hear from you.</p>
+  <a class="btn primary" href="mailto:Kaveetha.la@gmail.com">Email Me</a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/kaveetha-lakshani-wijendra-057226297">LinkedIn</a>
+</div></section>
+
+<footer>© 2026 Lakshani Wijendra · Connecting Business, Data &amp; Technology</footer>
+</body>
+</html>
